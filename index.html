@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BotFlix - Seu assistente virtual para encontrar filmes e séries</title>
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/styles.css">
+    <link rel="stylesheet" href="./src/css/animations.css">
+    <link rel="stylesheet" href="./src/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <div class="bg"></div>
+    <div class="bg bg2"></div>
+    <div class="bg bg2 bg3"></div>
+
+    <main class="container">
+        <div class="main-content">
+            <header class="brand-header">
+                <div class="container-logo">
+                    <img src="./src/images/images/botflix-robot.jpg" alt="Assistente robô BotFlix" class="robot-image">
+                    <h1 class="brand-title">BotFlix</h1>
+                </div>
+
+                <p class="brand-subtitle">Seu assistente virtual para encontrar filmes e séries</p>
+            </header>
+
+            <section class="search-card">
+                <div class="search-content">
+                    <div class="input-content">
+                        <textarea rows="3" id="mood-textarea" class="mood-textarea"
+                            placeholder="Digite como está se sentindo ou o que quer assistir..."></textarea>
+                    </div>
+
+                    <div class="examples">
+                        <h3 class="examples-title">Exemplos:</h3>
+                        <ul class="examples-list">
+                            <li>Quero assistir algo engraçado para relaxar</li>
+                            <li>Estou procurando algo emocionante</li>
+                            <li>Quero ver uma série de suspense</li>
+                        </ul>
+                    </div>
+
+                    <button id="search-button" class="search-button">
+                        <span class="play-icon">&#9654</span>
+                        Encontrar Filmes e Séries
+                    </button>
+                </div>
+            </section>
+
+            <div id="results" class="results">
+                <h2>Filmes e Séries Perfeitos para Você</h2>
+                <div id="movies-grid" class="movies-grid"></div>
+            </div>
+    </main>
+
+    <script src="./src/js/index.js"></script>
+</body>
+
+</html>
